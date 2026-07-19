@@ -28,7 +28,7 @@
 
 ## Links
 
-- Blog: https://gemug.github.io
+- Blog: https://gem-9ru.github.io
 - Email: yoojm02200@gmail.com
 
 <!--

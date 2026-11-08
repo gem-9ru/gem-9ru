@@ -25,7 +25,7 @@
 
 ## Featured
 
-- **[9RU BLOG](https://gem-9ru.github.io)** — 데이터·개인정보 등 공부한 내용을 정리하는 기술 블로그 (Jekyll + Chirpy)
+- **[9RU BLOG](https://gem-9ru.github.io)** — 데이터·개인정보 등 공부한 내용을 정리하는 기술 블로그 (Jekyll)
 - **PrivacyOps Hub** _(개발 중)_ — 개인정보 처리활동·데이터 인벤토리·리스크·개선조치·증적을 통합 관리하는 Ruby on Rails 기반 도구
 - **BOAZ 27기 · 데이터 시각화** — 빅데이터 연합동아리 BOAZ에서 데이터 시각화 스터디·프로젝트 진행
 

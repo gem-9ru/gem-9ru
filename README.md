@@ -55,7 +55,7 @@ Organization Leader @ HSPACE | Data Visualization · Privacy
 ### [Ad Assistant](https://github.com/gem-9ru/Ad-Assistant)
 
 메타 광고를 처음 하는 사장님에게 "다음엔 이 칸 하나만 바꿔 보세요"를 알려 주는 크롬 확장과 분석 페이지.
-지출 한도 11,000원으로 A/B 실험을 직접 돌렸고, 베이지안 판정을 3단계로 나눠 보여 줍니다. · [데모](https://ad-report.gem-9ru.com/analysis)
+지출 한도 11,000원으로 A/B 실험을 직접 돌렸고, 베이지안 판정을 3단계로 나눠 보여 줍니다. · [발표자료](https://github.com/gem-9ru/Ad-Assistant/blob/main/발표자료/광고어시스턴트_최종발표.pdf)
 
 `React` `TypeScript` `FastAPI` `Bayesian A/B Test` `Chrome Extension` `Naver API`
 

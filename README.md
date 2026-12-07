@@ -19,7 +19,7 @@ Organization Leader @ HSPACE | Data Visualization · Privacy
 
 ## Certifications
 
-- **CPPG** (개인정보관리사) · 한국CPO포럼
+- **CPPG** (개인정보관리사) · 한국CPO포럼 · 2026.04
 
 ## Experience
 
